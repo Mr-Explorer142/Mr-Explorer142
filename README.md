@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Tahmid Alam Tamim 👋</h1>
 
 <p align="center">
-  <em>Computer Science Student · Full-Stack Developer · Problem Solver</em>
+  <em>Computer Science Graduate · Full-Stack Developer · Problem Solver</em>
 </p>
 
 <p align="center">
