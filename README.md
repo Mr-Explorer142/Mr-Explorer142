@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=190&section=header&text=Tahmid%20Alam%20Tamim&fontSize=42&fontColor=ffffff&fontAlignY=36" width="100%" alt="Tahmid Alam Tamim" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,35:4f46e5,70:0ea5e9,100:22d3ee&height=240&section=header&text=Tahmid%20Alam%20Tamim&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Turning%20real-life%20problems%20into%20real-life%20products&descSize=17&descAlignY=56" width="100%" alt="Tahmid Alam Tamim" />
 </p>
 
 <p align="center">
@@ -15,7 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="#profile">👤 Profile</a> · <a href="#technical-skills">🛠️ Skills</a> · <a href="#featured-projects">🚀 Projects</a> · <a href="#education">🎓 Education</a> · <a href="#github-activity">📊 Activity</a>
+  <a href="#profile"><img src="https://img.shields.io/badge/Profile-1e3a8a?style=flat-square" alt="Profile" /></a>
+  <a href="#technical-skills"><img src="https://img.shields.io/badge/Skills-1e3a8a?style=flat-square" alt="Skills" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-1e3a8a?style=flat-square" alt="Projects" /></a>
+  <a href="#education"><img src="https://img.shields.io/badge/Education-1e3a8a?style=flat-square" alt="Education" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-1e3a8a?style=flat-square" alt="Activity" /></a>
 </p>
 
 ---
@@ -26,7 +30,7 @@ Full-stack developer working mainly with **Laravel, React and Vue.js**. I build 
 
 
 <details>
-<summary><b>💡 What am I working towards?</b></summary>
+<summary><b>What am I working towards?</b></summary>
 <br />
 
 A Full-Stack Developer role, building for both web and mobile.
@@ -34,7 +38,7 @@ A Full-Stack Developer role, building for both web and mobile.
 </details>
 
 <details>
-<summary><b>🤝 How to reach me</b></summary>
+<summary><b>How to reach me</b></summary>
 <br />
 
 Email me at [tahmidalamtamim142@gmail.com](mailto:tahmidalamtamim142@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/tahmid-alam-tamim142).
@@ -45,8 +49,42 @@ Email me at [tahmidalamtamim142@gmail.com](mailto:tahmidalamtamim142@gmail.com) 
 
 ## Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,python,react,vue,tailwind,bootstrap,laravel,mysql,postgres,git,github,docker,linux,bash,postman,notion&perline=9" alt="JavaScript, PHP, Python, React, Vue.js, Tailwind CSS, Bootstrap, Laravel, MySQL, PostgreSQL, Git, GitHub, Docker, Linux, Shell, Postman, Notion" />
+<p><strong>Languages</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</p>
+
+<p><strong>Frontend</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
+<p><strong>Backend & Databases</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+<p><strong>Tools</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell Scripting" />
+  <img src="https://img.shields.io/badge/Laravel_Cloud-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Cloud" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
 </p>
 
 ---
@@ -141,5 +179,5 @@ Bengali (Native) · English (Intermediate)
 <p align="center">Open to Full-Stack Developer opportunities. Feel free to connect.</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=100&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:4f46e5,100:0f172a&height=120&section=footer" width="100%" alt="" />
 </p>
